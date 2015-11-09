@@ -1,13 +1,15 @@
 Missing features
-Load settings from hardcoded xml file.
-Load toolbar from hardcoded xml file.
-Load control box hardcoded from xml file.
-Command line argument to load settings from xml file.
-Create set of useful toolbars for different profiles. 
-Create set of useful control boxes for different profiles. 
-Setting to load toolbar from xml file.
-Setting to load control box from xml file.
-Setting to toggle auto save of current settings xml file.
-
-UI in preference dialog to load, save, copy, delete profiles (xml files holding settings).
-
+Load settings from settings.xml file.
+Load toolbar from toolbar.xml file.
+Load control box control.xml file.
+Create set of useful toolbar.*.xml files for different profiles. 
+Create set of useful control.*.xml files for different profiles. 
+Create set of useful settings.*.xml files for different profiles. 
+Setting to load specific toolbar.*.xml file.
+Setting to load  specific control.*.xml file.
+Setting to toggle auto save of current settings.foo.xml file.
+Command line argument to load specific settings.*.xml file.
+UI in preference dialog to load, save, copy, delete settings.*.xml files.
+UI in preference dialog  to load specific toolbar.*.xml file.
+UI in preference dialog  to load  specific control.*.xml file.
+UI in preference dialog to toggle auto save of current settings.foo.xml file.
