@@ -3,7 +3,7 @@
 * Load settings from settings.xml file.
 * Command line argument to load specific settings.*.xml file.
 * Load toolbar from toolbar.xml file.
-* Load control box control.xml file.
+* Load control box from control.xml file.
 * Action to load specific settings.*.xml file.
 * Create set of useful toolbar.*.xml files for different profiles. 
 * Create set of useful control.*.xml files for different profiles. 
