@@ -1,5 +1,5 @@
 Missing features
-Load settings from settings.xml file.
+-Load settings from settings.xml file.
 Load toolbar from toolbar.xml file.
 Load control box control.xml file.
 Create set of useful toolbar.*.xml files for different profiles. 
