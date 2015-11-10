@@ -10,7 +10,7 @@ When implemented, Users can create shell scripts to start separate instances of 
 * Create set of useful settings.*.xml files for different profiles. 
 
 #Step2 
-When implemented, uses switch quickly between profiles inside single instance of dasher. 
+When implemented, users can switch quickly between profiles inside single instance of dasher. They can also start separate instances of dasher with different commands and settings. No special shell script required. 
 * Command line argument to load specific settings.*.xml file.
 * Toolbar&Control box command to load specific settings.*.xml file.
 * Setting to load specific toolbar.*.xml file.
