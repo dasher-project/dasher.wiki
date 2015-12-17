@@ -2,7 +2,7 @@ For each of the usage profiles (Direct entry, Write/Compose, Conversation, Give 
 
 #Step1
 When implemented, Users can create shell scripts to start separate instances of dasher with desired settings and commands available in toolbar and control box. 
-* Load settings from settings.xml file.
+* Load settings from settings.xml file. (DONE)
 * Load toolbar from toolbar.xml file.
 * Load control box from control.xml file. (DONE)
 * Create set of useful toolbar.*.xml files for different profiles. 
@@ -11,7 +11,7 @@ When implemented, Users can create shell scripts to start separate instances of 
 
 #Step2 
 When implemented, users can switch quickly between profiles inside single instance of dasher. They can also start separate instances of dasher with different commands and settings. No special shell script required. 
-* Command line argument to load specific settings.*.xml file.
+* Command line argument to load specific settings.*.xml file. (DONE)
 * Toolbar&Control box command to load specific settings.*.xml file.
 * Setting to load specific toolbar.*.xml file.
 * Setting to load  specific control.*.xml file.
