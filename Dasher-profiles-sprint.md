@@ -6,7 +6,7 @@ When implemented, Users can create shell scripts to start separate instances of 
 * Load toolbar from toolbar.xml file.
 * Load control box from control.xml file. (DONE)
 * Create set of useful toolbar.*.xml files for different profiles. 
-* Create set of useful control.*.xml files for different profiles. 
+* Create set of useful control.*.xml files for different profiles. (DONE) 
 * Create set of useful settings.*.xml files for different profiles. (DONE)
 
 #Step2 
