@@ -14,7 +14,7 @@ When implemented, users can switch quickly between profiles inside single instan
 * Command line argument to load specific settings.*.xml file. (DONE)
 * Toolbar&Control box command to load specific settings.*.xml file.
 * Setting to load specific toolbar.*.xml file.
-* Setting to load  specific control.*.xml file.
+* Setting to load  specific control.*.xml file. (DONE)
 * Setting to toggle auto save of current settings.foo.xml file.
 
 #Step3 
