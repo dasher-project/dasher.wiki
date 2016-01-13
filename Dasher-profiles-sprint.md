@@ -21,7 +21,7 @@ When implemented, users can switch quickly between profiles inside single instan
 When implemented, users can manage profiles through the preferences UI. 
 * UI in preference dialog to load, save, copy, delete settings.*.xml files.
 * UI in preference dialog  to load specific toolbar.*.xml file.
-* UI in preference dialog  to load  specific control.*.xml file.
+* UI in preference dialog  to load  specific control.*.xml file. (DONE Win32)
 * UI in preference dialog to toggle auto save of current settings.foo.xml file.
 
 #Step4
