@@ -4,3 +4,5 @@
 * [[Dasher remembers sprint]]
 * [[Affordable eyetracking for Dasher sprint]]
 * [[Dasher profiles sprint]] (mostly DONE)
+
+##[Dasher 5.0 videos](https://www.youtube.com/channel/UC7MUABYykiQBkMnVS3NRFqw/videos?view=0&flow=grid&sort=p)
