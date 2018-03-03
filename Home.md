@@ -1,5 +1,5 @@
 # Announcements
-[[Current plan after sad losses of David McKay and Ada Majorek]]
+03.2018 [[Current plan after sad losses of David McKay and Ada Majorek]]
 
 
 ***
