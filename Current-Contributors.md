@@ -5,4 +5,12 @@ I am trying to revitalize the software development efforts on the project. There
 
 We also need to improve the end-user experience such as the on-boarding process. Because this definitely needs to be end-user driven effort to prevent any type of software bloat.
 
-More about me: https://stackoverflow.com/users/626563/cegrd
+More about me:
+* Developer Story: https://stackoverflow.com/users/626563/cegrd
+* Github Repo: https://github.com/cagdasgerede/
+
+
+# Will Wade
+
+* https://acecentre.org.uk
+* https://openassistive.org
